@@ -51,7 +51,9 @@ defmodule NervesContainersBananapiM1.MixProject do
         {"TARGET_ARCH", "arm"},
         {"TARGET_CPU", "cortex_a7"},
         {"TARGET_OS", "linux"},
-        {"TARGET_ABI", "gnueabihf"}
+        {"TARGET_ABI", "gnueabihf"},
+        {"TARGET_GCC_FLAGS",
+         "-mabi=aapcs-linux -mfpu=vfpv4-d16 -marm -fstack-protector-strong -mfloat-abi=hard -mcpu=cortex-a7 -fPIE -pie -Wl,-z,now -Wl,-z,relro"}
       ],
       checksum: package_files()
     ]
