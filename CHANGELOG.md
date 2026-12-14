@@ -1,4 +1,8 @@
-## v1.35.5
+# Changelog
+
+This system has its own version numbers.
+
+## v2.0.0
 
 * Changes
   * Support Nerves 2
